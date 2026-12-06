@@ -42,6 +42,16 @@ export function fetchPage(url, redirectsRemaining = MAX_REDIRECTS) {
       },
       (response) => {
         const status = response.statusCode ?? 0;
+        if (response.headers["cf-mitigated"]?.toLowerCase() === "challenge") {
+          response.resume();
+          reject(new Error(
+            `Cloudflare browser challenge fetching ${url} (HTTP ${status}). ` +
+            "AAA is blocking automated access; the HTTPS client cannot solve this challenge. " +
+            "Request automated access from AAA or configure AAA_HOME_URL and AAA_STATES_URL " +
+            "to an approved source serving complete AAA HTML pages. No price data was updated.",
+          ));
+          return;
+        }
         if (status >= 300 && status < 400 && response.headers.location) {
           response.resume();
           if (redirectsRemaining === 0) {

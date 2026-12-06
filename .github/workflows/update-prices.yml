@@ -45,6 +45,9 @@ jobs:
           uv run --frozen pytest tests/test_update_prices.py
 
       - name: Fetch AAA pages
+        env:
+          AAA_HOME_URL: ${{ vars.AAA_HOME_URL || 'https://gasprices.aaa.com/' }}
+          AAA_STATES_URL: ${{ vars.AAA_STATES_URL || 'https://gasprices.aaa.com/state-gas-price-averages/' }}
         run: node scripts/fetch_aaa.mjs "$RUNNER_TEMP/aaa-home.html" "$RUNNER_TEMP/aaa-states.html"
 
       - name: Update prices

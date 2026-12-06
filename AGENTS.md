@@ -76,6 +76,16 @@ writing data. Rerunning it for unchanged prices is idempotent. GitHub Actions
 fetches the two AAA pages directly with Node's HTTPS client, observes AAA's
 10-second crawl delay, and passes the saved pages to the Python updater.
 
+AAA may return a Cloudflare browser challenge, including an HTTP 403 with
+`cf-mitigated: challenge`. The HTTPS client cannot complete that challenge;
+retries or a headless browser are not a reliable fix. The update fails before
+changing price data. Restore automated access with AAA, or set the repository
+Actions variables `AAA_HOME_URL` and `AAA_STATES_URL` to an approved source
+serving the complete national and state HTML pages. Both pages must report the
+same date, and the updater rejects dates older than the existing database.
+For a local recovery, save both complete pages in a browser and pass them with
+`--home-html` and `--states-html` as described below.
+
 Run the parser and update-pipeline fixtures without network access using:
 
 ```sh
