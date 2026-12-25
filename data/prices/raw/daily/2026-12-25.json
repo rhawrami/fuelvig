@@ -1,0 +1,323 @@
+{
+  "source": {
+    "name": "AAA Gas Prices",
+    "nationalUrl": "https://gasprices.aaa.com/",
+    "statesUrl": "https://gasprices.aaa.com/state-gas-price-averages/"
+  },
+  "date": "2026-12-25",
+  "national": {
+    "regular": 3.3492,
+    "midGrade": 3.8942,
+    "premium": 4.2744,
+    "diesel": 4.9726,
+    "e85": 2.4725
+  },
+  "states": {
+    "AK": {
+      "regular": 3.8679,
+      "midGrade": 4.094,
+      "premium": 4.3085,
+      "diesel": 5.3553
+    },
+    "AL": {
+      "regular": 3.0305,
+      "midGrade": 3.5274,
+      "premium": 3.9437,
+      "diesel": 4.7216
+    },
+    "AR": {
+      "regular": 2.8972,
+      "midGrade": 3.4055,
+      "premium": 3.7567,
+      "diesel": 4.4601
+    },
+    "AZ": {
+      "regular": 3.494,
+      "midGrade": 3.8679,
+      "premium": 4.1953,
+      "diesel": 5.0357
+    },
+    "CA": {
+      "regular": 5.1657,
+      "midGrade": 5.4009,
+      "premium": 5.5998,
+      "diesel": 6.7685
+    },
+    "CO": {
+      "regular": 3.1283,
+      "midGrade": 3.5268,
+      "premium": 3.8647,
+      "diesel": 4.4336
+    },
+    "CT": {
+      "regular": 3.4669,
+      "midGrade": 4.1909,
+      "premium": 4.6093,
+      "diesel": 5.5939
+    },
+    "DC": {
+      "regular": 3.7829,
+      "midGrade": 4.4573,
+      "premium": 4.7979,
+      "diesel": 5.9897
+    },
+    "DE": {
+      "regular": 3.1506,
+      "midGrade": 3.7828,
+      "premium": 4.0895,
+      "diesel": 5.2786
+    },
+    "FL": {
+      "regular": 3.2857,
+      "midGrade": 3.7706,
+      "premium": 4.1043,
+      "diesel": 4.9738
+    },
+    "GA": {
+      "regular": 2.8374,
+      "midGrade": 3.316,
+      "premium": 3.7529,
+      "diesel": 4.5083
+    },
+    "HI": {
+      "regular": 5.5078,
+      "midGrade": 5.7774,
+      "premium": 6.0364,
+      "diesel": 7.1228
+    },
+    "IA": {
+      "regular": 2.8116,
+      "midGrade": 3.1787,
+      "premium": 3.717,
+      "diesel": 4.3194
+    },
+    "ID": {
+      "regular": 3.146,
+      "midGrade": 3.4518,
+      "premium": 3.704,
+      "diesel": 4.7833
+    },
+    "IL": {
+      "regular": 3.5039,
+      "midGrade": 4.1247,
+      "premium": 4.6836,
+      "diesel": 4.9423
+    },
+    "IN": {
+      "regular": 3.3539,
+      "midGrade": 3.9602,
+      "premium": 4.4805,
+      "diesel": 5.0545
+    },
+    "KS": {
+      "regular": 2.9462,
+      "midGrade": 3.3142,
+      "premium": 3.6784,
+      "diesel": 4.248
+    },
+    "KY": {
+      "regular": 2.998,
+      "midGrade": 3.5749,
+      "premium": 4.0148,
+      "diesel": 4.6696
+    },
+    "LA": {
+      "regular": 3.0108,
+      "midGrade": 3.5253,
+      "premium": 3.9304,
+      "diesel": 4.6266
+    },
+    "MA": {
+      "regular": 3.379,
+      "midGrade": 4.0628,
+      "premium": 4.4896,
+      "diesel": 5.4179
+    },
+    "MD": {
+      "regular": 3.2196,
+      "midGrade": 3.8369,
+      "premium": 4.1576,
+      "diesel": 5.2922
+    },
+    "ME": {
+      "regular": 3.3539,
+      "midGrade": 3.8801,
+      "premium": 4.4006,
+      "diesel": 5.4097
+    },
+    "MI": {
+      "regular": 3.4995,
+      "midGrade": 4.1596,
+      "premium": 4.7643,
+      "diesel": 4.9756
+    },
+    "MN": {
+      "regular": 3.0666,
+      "midGrade": 3.5696,
+      "premium": 4.0877,
+      "diesel": 4.6079
+    },
+    "MO": {
+      "regular": 2.9271,
+      "midGrade": 3.3164,
+      "premium": 3.6562,
+      "diesel": 4.3482
+    },
+    "MS": {
+      "regular": 3.0544,
+      "midGrade": 3.5317,
+      "premium": 3.925,
+      "diesel": 4.5926
+    },
+    "MT": {
+      "regular": 3.2892,
+      "midGrade": 3.6035,
+      "premium": 3.9504,
+      "diesel": 4.4798
+    },
+    "NC": {
+      "regular": 3.1604,
+      "midGrade": 3.634,
+      "premium": 4.0319,
+      "diesel": 4.7672
+    },
+    "ND": {
+      "regular": 3.0467,
+      "midGrade": 3.426,
+      "premium": 3.7754,
+      "diesel": 4.5879
+    },
+    "NE": {
+      "regular": 3.057,
+      "midGrade": 3.3575,
+      "premium": 3.8181,
+      "diesel": 4.3765
+    },
+    "NH": {
+      "regular": 3.3251,
+      "midGrade": 3.916,
+      "premium": 4.3967,
+      "diesel": 5.3075
+    },
+    "NJ": {
+      "regular": 3.3941,
+      "midGrade": 4.0372,
+      "premium": 4.3513,
+      "diesel": 5.1889
+    },
+    "NM": {
+      "regular": 3.2624,
+      "midGrade": 3.7158,
+      "premium": 4.0505,
+      "diesel": 4.5602
+    },
+    "NV": {
+      "regular": 4.2306,
+      "midGrade": 4.5357,
+      "premium": 4.845,
+      "diesel": 5.7203
+    },
+    "NY": {
+      "regular": 3.5839,
+      "midGrade": 4.1666,
+      "premium": 4.5595,
+      "diesel": 5.728
+    },
+    "OH": {
+      "regular": 2.8372,
+      "midGrade": 3.3874,
+      "premium": 3.925,
+      "diesel": 4.6968
+    },
+    "OK": {
+      "regular": 2.8645,
+      "midGrade": 3.3123,
+      "premium": 3.6305,
+      "diesel": 4.0883
+    },
+    "OR": {
+      "regular": 3.7319,
+      "midGrade": 3.9719,
+      "premium": 4.286,
+      "diesel": 5.4605
+    },
+    "PA": {
+      "regular": 3.6018,
+      "midGrade": 4.1062,
+      "premium": 4.4905,
+      "diesel": 5.7294
+    },
+    "RI": {
+      "regular": 3.3247,
+      "midGrade": 4.065,
+      "premium": 4.4333,
+      "diesel": 5.2706
+    },
+    "SC": {
+      "regular": 3.0623,
+      "midGrade": 3.545,
+      "premium": 3.9298,
+      "diesel": 4.496
+    },
+    "SD": {
+      "regular": 3.0475,
+      "midGrade": 3.3147,
+      "premium": 3.8311,
+      "diesel": 4.3811
+    },
+    "TN": {
+      "regular": 2.9564,
+      "midGrade": 3.4604,
+      "premium": 3.8668,
+      "diesel": 4.6954
+    },
+    "TX": {
+      "regular": 2.933,
+      "midGrade": 3.4589,
+      "premium": 3.8372,
+      "diesel": 4.3706
+    },
+    "UT": {
+      "regular": 3.1094,
+      "midGrade": 3.3811,
+      "premium": 3.637,
+      "diesel": 4.7326
+    },
+    "VA": {
+      "regular": 3.2679,
+      "midGrade": 3.7906,
+      "premium": 4.1897,
+      "diesel": 5.3627
+    },
+    "VT": {
+      "regular": 3.5467,
+      "midGrade": 4.1803,
+      "premium": 4.6293,
+      "diesel": 5.3188
+    },
+    "WA": {
+      "regular": 4.1018,
+      "midGrade": 4.4121,
+      "premium": 4.6451,
+      "diesel": 5.9014
+    },
+    "WI": {
+      "regular": 2.964,
+      "midGrade": 3.5704,
+      "premium": 4.1122,
+      "diesel": 4.645
+    },
+    "WV": {
+      "regular": 3.2236,
+      "midGrade": 3.637,
+      "premium": 4.0795,
+      "diesel": 5.3455
+    },
+    "WY": {
+      "regular": 3.2747,
+      "midGrade": 3.5111,
+      "premium": 3.8175,
+      "diesel": 4.77
+    }
+  }
+}
